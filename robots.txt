@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://edenbager.github.io/dani-taxi-site/sitemap.xml
